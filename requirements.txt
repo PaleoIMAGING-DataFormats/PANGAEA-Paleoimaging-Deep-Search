@@ -1,0 +1,14 @@
+pangaeapy>=1.1.2
+pandas>=2.0,<3.0  # upsetplot 0.9.0 (latest release) relies on inplace fillna
+                  # semantics broken by pandas 3.0's always-on copy-on-write;
+                  # pin <3.0 until upsetplot releases a fix
+requests>=2.31
+matplotlib>=3.8
+seaborn>=0.13
+tqdm>=4.66
+pyarrow>=14.0
+cartopy>=0.25
+upsetplot>=0.9
+scikit-learn>=1.9
+scipy>=1.18
+jupyter>=1.1

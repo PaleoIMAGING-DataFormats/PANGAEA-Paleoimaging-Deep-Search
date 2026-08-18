@@ -1,0 +1,34 @@
+Scope,Field,Status,Source,Source URL,Mandatory
+Dataset-level,Title,"Mandatory — ""Title"" listed as mandatory dataset-submission field",Authors Guides,https://wiki.pangaea.de/wiki/Authors_Guides,True
+Dataset-level,Author(s)/Creators,"Mandatory — ""Authors"" listed as mandatory dataset-submission field",Authors Guides,https://wiki.pangaea.de/wiki/Authors_Guides,True
+Dataset-level,Abstract,"Mandatory (""if data are a supplement to a publication or the data set is a data publication"")",Metadata,https://wiki.pangaea.de/wiki/Metadata,True
+Dataset-level,License,Mandatory — listed as mandatory dataset-submission field,Authors Guides,https://wiki.pangaea.de/wiki/Authors_Guides,True
+Dataset-level,"Principal Investigator (PI), full name + email, per data series","Mandatory — ""PI (principle investigator/originator) for each data series (full name with email)""",Metadata,https://wiki.pangaea.de/wiki/Metadata,True
+Dataset-level,Reference(s),"Mandatory (""one if data are a supplement to a publication or several if data are a compilation from various sources"")",Metadata,https://wiki.pangaea.de/wiki/Metadata,True
+Dataset-level,Method (per data series),"Mandatory — ""for each data series (with URI or description as pdf)""",Metadata,https://wiki.pangaea.de/wiki/Metadata,True
+Dataset-level,Year of publication,Mandatory element of a complete dataset citation,Citation,https://wiki.pangaea.de/wiki/Citation,True
+Dataset-level,Type of dataset publication,Mandatory element of a complete dataset citation,Citation,https://wiki.pangaea.de/wiki/Citation,True
+Dataset-level,Publisher,Mandatory element of a complete dataset citation,Citation,https://wiki.pangaea.de/wiki/Citation,True
+Dataset-level,Persistent identifier (DOI),Mandatory element of a complete dataset citation,Citation,https://wiki.pangaea.de/wiki/Citation,True
+Dataset-level,Keyword(s),Optional/recommended,Metadata,https://wiki.pangaea.de/wiki/Metadata,False
+Dataset-level,Project(s) — full name and acronym,Optional/recommended,Metadata,https://wiki.pangaea.de/wiki/Metadata,False
+Dataset-level,Comment (dataset-level),Optional,Metadata,https://wiki.pangaea.de/wiki/Metadata,False
+Dataset-level,Cross-references to other versions (URI),Optional,Metadata,https://wiki.pangaea.de/wiki/Metadata,False
+Event-level,Event label,"Mandatory — ""Event labels are unique and must not contain blanks""",Event,https://wiki.pangaea.de/wiki/Event,True
+Event-level,Latitude / Longitude,"Mandatory — ""must be specified in decimal degrees and conform to WGS84""",Event,https://wiki.pangaea.de/wiki/Event,True
+Event-level,"Date/Time (ISO format, UTC)","Mandatory (""provided as ISO-format YYYY-MM-DDThh:mm:ss, UTC"")",Event,https://wiki.pangaea.de/wiki/Event,True
+Event-level,Elevation,"Optional — ""positive above mean sea level, negative below mean sea level"" (the ""3rd geocode"")",Event,https://wiki.pangaea.de/wiki/Event,False
+Event-level,Location (free-text geographic name),"Optional — e.g. ""North Sea; Espoo, Finland""",Event,https://wiki.pangaea.de/wiki/Event,False
+Event-level,Campaign / Project association,"Optional — ""may be associated with the Event""",Event,https://wiki.pangaea.de/wiki/Event,False
+Event-level,Comment (event-level),"Optional — ""free text which should be closely event specific""",Event,https://wiki.pangaea.de/wiki/Event,False
+Event-level,Device/method used for sampling,"Mandatory per the general metadata overview (not explicitly re-stated as mandatory on the Event page itself — noted as a discrepancy, not resolved by guessing)",Metadata,https://wiki.pangaea.de/wiki/Metadata,True
+Campaign-level,Campaign label (e.g. cruise number),Mandatory (if a campaign applies),Authors Guides,https://wiki.pangaea.de/wiki/Authors_Guides,True
+Campaign-level,"Start date/time (ISO, UTC)",Mandatory (if a campaign applies),Authors Guides,https://wiki.pangaea.de/wiki/Authors_Guides,True
+Campaign-level,"End date/time (ISO, UTC)",Mandatory (if a campaign applies),Authors Guides,https://wiki.pangaea.de/wiki/Authors_Guides,True
+Campaign-level,Responsible scientist(s),Mandatory (if a campaign applies),Authors Guides,https://wiki.pangaea.de/wiki/Authors_Guides,True
+Campaign-level,"Basis (ship/station name), start/end ports",Optional/recommended,Authors Guides,https://wiki.pangaea.de/wiki/Authors_Guides,False
+Parameter-level,"Parameter name (full, not abbreviated)","Mandatory — ""Mandatory fields are underlined"" in the field definitions; Parameter Name is underlined",Parameter,https://wiki.pangaea.de/wiki/Parameter,True
+Parameter-level,Unit,"Mandatory for numeric parameters — ""should be given for all numeric-parameters""; text parameters have no unit",Parameter,https://wiki.pangaea.de/wiki/Parameter,True
+Parameter-level,Short name/abbreviation,"Not explicitly marked mandatory on this page — treated as strong best-practice guidance, not confirmed as a hard requirement (stated explicitly rather than guessed)",Parameter,https://wiki.pangaea.de/wiki/Parameter,False
+Parameter-level,PI for the measured parameter,Optional/recommended (per the general metadata overview),Metadata,https://wiki.pangaea.de/wiki/Metadata,False
+Parameter-level,Method/instrument reference,"Optional/recommended (per the general metadata overview); mandatory at the data-series level per Metadata page (see dataset-level table above) — the two pages are not perfectly consistent, noted rather than reconciled by assumption",Metadata,https://wiki.pangaea.de/wiki/Metadata,False

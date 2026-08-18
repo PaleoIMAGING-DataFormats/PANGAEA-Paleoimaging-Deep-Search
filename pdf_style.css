@@ -1,0 +1,53 @@
+/*
+ * pdf_style.css
+ *
+ * Used by the pandoc -> wkhtmltopdf export of pangaea_paleoimaging_findings.md
+ * (see README.md, "Generating the PDF summary"). Page margins themselves are
+ * set via --pdf-engine-opt flags on the pandoc command line, not here -- this
+ * file only controls in-page break behavior: keep figures/tables from being
+ * split across a page boundary, and avoid stranding a heading alone at the
+ * bottom of a page with its content pushed to the next one.
+ *
+ * Created by A. L. Belem & FRIDAY
+ */
+
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.4;
+}
+
+/* Never split a figure (image) or table across a page break. */
+img,
+table,
+figure {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+/* Don't leave a heading orphaned at the bottom of a page -- keep it
+   attached to whatever follows it. */
+h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid;
+    break-after: avoid;
+}
+
+/* Avoid starting a new page with just one or two lines of a paragraph
+   left over (orphans/widows), and don't split a paragraph awkwardly. */
+p {
+    orphans: 3;
+    widows: 3;
+}
+
+/* Keep table rows themselves intact even if the table as a whole must
+   break across a page (long tables, e.g. the metadata requirements one). */
+tr {
+    page-break-inside: avoid;
+    break-inside: avoid;
+}
+
+/* Images should never overflow the printable page width. */
+img {
+    max-width: 100%;
+    height: auto;
+}

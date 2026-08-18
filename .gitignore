@@ -1,0 +1,42 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Script outputs (downloaded data, do not version)
+# Scoped to repo root only (/*.csv), not **/*.csv -- figures/*.csv (the
+# Section 10 metadata table export) IS versioned, see below.
+/*.csv
+pangaea_hsi_xrf_ct_results.csv
+
+# Committed data artifacts -- explicitly INCLUDED (not ignored). A fresh
+# clone must be able to open and run the notebook immediately, with no
+# live PANGAEA re-scrape required. See README.md, "Reproducibility".
+!pangaea_df_datasets.parquet
+!pangaea_df_events.parquet
+!pangaea_df_params.parquet
+!pangaea_df_authors.parquet
+!pangaea_metadata_cache.pkl
+
+# Figures exported by the notebook are versioned, including the Section 10
+# metadata table CSV export -- do not let the blanket rule above catch it.
+!figures/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
